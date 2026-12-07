@@ -277,6 +277,14 @@ struct ContentView: View {
         }
         .frame(height: 170)
     }
+
+    private var actionsCard: some View {
+        VStack(spacing: 12) {
+            HStack(spacing: 12) {
+                actionButton(title: "Respring", hint: "Restart SpringBoard", action: { handleAction("respring") })
+                actionButton(title: "Userspace Reboot", hint: "Safe reboot", action: { handleAction("userspace") })
+            }
+            HStack(spacing: 12) {
                 actionButton(title: "Rebuild Icon Cache", hint: "Refresh icons", action: { handleAction("uicache") })
                 actionButton(title: "Tweaks", hint: "Injection status", action: { handleAction("tweaks") })
             }
